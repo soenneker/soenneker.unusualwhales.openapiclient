@@ -58,7 +58,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
         public string Date { get => _explicitNullValueDate; set { _explicitNullValueDate = value; AdditionalData?.Remove("date"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("date"); else _explicitNullProperties?.Remove("date"); } }
         private string _explicitNullValueDate = default!;
 #endif
-        /// <summary>Price where net dealer gamma crosses zero, nearest to spot — the zero-gamma level.</summary>
+        /// <summary>The zero-gamma level: the price nearest spot where net dealer gamma changes sign between two adjacent strikes, interpolated linearly between them.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? GammaFlip { get => _explicitNullValueGammaFlip; set { _explicitNullValueGammaFlip = value; AdditionalData?.Remove("gamma_flip"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("gamma_flip"); else _explicitNullProperties?.Remove("gamma_flip"); } }

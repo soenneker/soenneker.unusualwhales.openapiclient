@@ -7349,7 +7349,7 @@ components:
       title: Gamma
       type: string
     Gamma Flip:
-      description: Price where net dealer gamma crosses zero, nearest to spot — the zero-gamma level.
+      description: 'The zero-gamma level: the price nearest spot where net dealer gamma changes sign between two adjacent strikes, interpolated linearly between them.'
       example: '560'
       nullable: true
       title: Gamma Flip
@@ -39126,8 +39126,8 @@ paths:
         - `call_wall`: strike above spot with the largest positive net gamma (resistance)
         - `put_wall`: strike below spot with the largest positive net gamma (support)
         - `gamma_magnet`: strike with the largest-magnitude net gamma (the strongest pin)
-        - `gamma_flip`: interpolated price where net dealer gamma crosses zero (between the two
-          strikes).
+        - `gamma_flip`: the zero-gamma crossing nearest spot. Wherever net gamma changes sign between two
+          adjacent strikes, the crossing price is interpolated linearly between those strikes.
         
         The levels are built from **directionalized volume** by default. This is the exposure dealers took on from
         the day's ask/bid sided flow, updated through the session. Pass `source` to derive them from another
@@ -39149,10 +39149,10 @@ paths:
         If a request returns 503, retry it after the `Retry-After` seconds.
         
         To determine the gamma regime, use the sign of net gamma from
-        `/api/stock/{ticker}/greek-exposure` (`call_gamma + put_gamma`). Positive net gamma means price is
-        above the flip and hedging tends to dampen volatility. Negative net gamma means price is below the flip
-        and hedging tends to amplify volatility. `gamma_flip` is a cumulative zero-crossing that can be `null`
-        or far from spot, so do not use it for regime detection.
+        `/api/stock/{ticker}/greek-exposure` (`call_gamma + put_gamma`). When net gamma is positive, hedging
+        tends to dampen volatility. When it is negative, hedging tends to amplify volatility. `gamma_flip` comes
+        from the per-strike profile at the snapshot spot price, not from gamma recalculated at other spot prices.
+        It can be `null` or far from spot, so do not use it for regime detection.
         
         For backtesting with exposure series, read [Point-in-time data](https://api.unusualwhales.com/docs/guides/backtesting/data-timing) for snapshot timing and revision caveats before treating a historical row as point-in-time.
       operationId: PublicApi.TickerController.gex_levels
