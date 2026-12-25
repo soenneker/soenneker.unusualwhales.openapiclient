@@ -116,7 +116,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Api.Stock.Item.OptionChains
             /// <summary>When true, return an enriched row per contract (strike, expiry, type, NBBO, IV, OI, volume, delta, gamma, theta, vega, rho, last_tape_time) instead of the default array of option-symbol strings. Enriched rows are paginated with `limit` and `page`.</summary>
             [QueryParameter("greeks")]
             public bool? Greeks { get; set; }
-            /// <summary>How many enriched rows to return when `greeks=true`. Max: 500. Min: 1. Returns up to 500 when omitted.</summary>
+            /// <summary>How many enriched rows to return. Applies only when `greeks=true` and is ignored otherwise. Max: 500. Min: 1. Returns up to 500 when omitted.</summary>
             [QueryParameter("limit")]
             public int? Limit { get; set; }
             /// <summary>Page number of enriched rows when `greeks=true`. Starts on page 0.</summary>

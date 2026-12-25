@@ -6391,11 +6391,11 @@
             "in": "query",
             "description": "",
             "schema": {
-              "title": "Default 50 Max 100 Min 1",
-              "maximum": 100,
+              "title": "Default 50, Max 500 Min 1",
+              "maximum": 500,
               "minimum": 1,
               "type": "integer",
-              "description": "How many items to return. Default: 50. Max: 100. Min: 1.",
+              "description": "How many items to return. Default: 50. Max: 500. Min: 1.",
               "default": 50,
               "example": 10
             }
@@ -6501,11 +6501,11 @@
             "in": "query",
             "description": "",
             "schema": {
-              "title": "Default 50 Max 100 Min 1",
-              "maximum": 100,
+              "title": "Default 50, Max 500 Min 1",
+              "maximum": 500,
               "minimum": 1,
               "type": "integer",
-              "description": "How many items to return. Default: 50. Max: 100. Min: 1.",
+              "description": "How many items to return. Default: 50. Max: 500. Min: 1.",
               "default": 50,
               "example": 10
             }
@@ -9705,12 +9705,12 @@
             "in": "query",
             "description": "",
             "schema": {
-              "title": "Default 500 Max 500 Min 1",
+              "title": "Default 50, Max 500 Min 1",
               "maximum": 500,
               "minimum": 1,
               "type": "integer",
-              "description": "How many items to return. Max: 500. Min: 1. Returns up to 500 when omitted.",
-              "default": 500,
+              "description": "How many items to return. Default: 50. Max: 500. Min: 1.",
+              "default": 50,
               "example": 10
             }
           },
@@ -9863,12 +9863,12 @@
             "in": "query",
             "description": "",
             "schema": {
-              "title": "Default 500 Max 500 Min 1",
+              "title": "Default 50, Max 500 Min 1",
               "maximum": 500,
               "minimum": 1,
               "type": "integer",
-              "description": "How many items to return. Max: 500. Min: 1. Returns up to 500 when omitted.",
-              "default": 500,
+              "description": "How many items to return. Default: 50. Max: 500. Min: 1.",
+              "default": 50,
               "example": 10
             }
           },
@@ -10051,12 +10051,12 @@
             "in": "query",
             "description": "",
             "schema": {
-              "title": "Default 500 Max 500 Min 1",
+              "title": "Default 50, Max 500 Min 1",
               "maximum": 500,
               "minimum": 1,
               "type": "integer",
-              "description": "How many items to return. Max: 500. Min: 1. Returns up to 500 when omitted.",
-              "default": 500,
+              "description": "How many items to return. Default: 50. Max: 500. Min: 1.",
+              "default": 50,
               "example": 10
             }
           },
@@ -10188,12 +10188,12 @@
             "in": "query",
             "description": "",
             "schema": {
-              "title": "Default 500 Max 500 Min 1",
+              "title": "Default 50, Max 500 Min 1",
               "maximum": 500,
               "minimum": 1,
               "type": "integer",
-              "description": "How many items to return. Max: 500. Min: 1. Returns up to 500 when omitted.",
-              "default": 500,
+              "description": "How many items to return. Default: 50. Max: 500. Min: 1.",
+              "default": 50,
               "example": 10
             }
           },
@@ -10363,12 +10363,12 @@
             "in": "query",
             "description": "",
             "schema": {
-              "title": "Default 500 Max 500 Min 1",
+              "title": "Default 50, Max 500 Min 1",
               "maximum": 500,
               "minimum": 1,
               "type": "integer",
-              "description": "How many items to return. Max: 500. Min: 1. Returns up to 500 when omitted.",
-              "default": 500,
+              "description": "How many items to return. Default: 50. Max: 500. Min: 1.",
+              "default": 50,
               "example": 10
             }
           },
@@ -10538,12 +10538,12 @@
             "in": "query",
             "description": "",
             "schema": {
-              "title": "Default 500 Max 500 Min 1",
+              "title": "Default 50, Max 500 Min 1",
               "maximum": 500,
               "minimum": 1,
               "type": "integer",
-              "description": "How many items to return. Max: 500. Min: 1. Returns up to 500 when omitted.",
-              "default": 500,
+              "description": "How many items to return. Default: 50. Max: 500. Min: 1.",
+              "default": 50,
               "example": 10
             }
           },
@@ -10724,12 +10724,12 @@
             "in": "query",
             "description": "",
             "schema": {
-              "title": "Default 500 Max 500 Min 1",
+              "title": "Default 50, Max 500 Min 1",
               "maximum": 500,
               "minimum": 1,
               "type": "integer",
-              "description": "How many items to return. Max: 500. Min: 1. Returns up to 500 when omitted.",
-              "default": 500,
+              "description": "How many items to return. Default: 50. Max: 500. Min: 1.",
+              "default": 50,
               "example": 10
             }
           },
@@ -10858,12 +10858,12 @@
             "in": "query",
             "description": "",
             "schema": {
-              "title": "Default 500 Max 500 Min 1",
+              "title": "Default 50, Max 500 Min 1",
               "maximum": 500,
               "minimum": 1,
               "type": "integer",
-              "description": "How many items to return. Max: 500. Min: 1. Returns up to 500 when omitted.",
-              "default": 500,
+              "description": "How many items to return. Default: 50. Max: 500. Min: 1.",
+              "default": 50,
               "example": 10
             }
           },
@@ -11729,10 +11729,12 @@
             "in": "query",
             "description": "",
             "schema": {
-              "title": "Min Limit 1",
+              "title": "Default 500 Max 500 Min 1",
+              "maximum": 500,
               "minimum": 1,
               "type": "integer",
-              "description": "How many items to return. If no limit is given, returns all matching data. Min: 1.",
+              "description": "How many items to return. Max: 500. Min: 1. Returns up to 500 when omitted.",
+              "default": 500,
               "example": 10
             }
           }
@@ -12963,11 +12965,16 @@
           {
             "name": "limit",
             "in": "query",
-            "description": "How many items to return. Defaults to 100. Max 200.",
+            "description": "",
             "schema": {
-              "type": "integer"
-            },
-            "example": "100"
+              "title": "Default 50, Max 500 Min 1",
+              "maximum": 500,
+              "minimum": 1,
+              "type": "integer",
+              "description": "How many items to return. Default: 50. Max: 500. Min: 1.",
+              "default": 50,
+              "example": 10
+            }
           },
           {
             "name": "date",
@@ -13092,10 +13099,12 @@
             "in": "query",
             "description": "",
             "schema": {
-              "title": "Min Limit 1",
+              "title": "Default 500 Max 500 Min 1",
+              "maximum": 500,
               "minimum": 1,
               "type": "integer",
-              "description": "How many items to return. If no limit is given, returns all matching data. Min: 1.",
+              "description": "How many items to return. Max: 500. Min: 1. Returns up to 500 when omitted.",
+              "default": 500,
               "example": 10
             }
           },
@@ -13201,10 +13210,12 @@
             "in": "query",
             "description": "",
             "schema": {
-              "title": "Min Limit 1",
+              "title": "Default 500 Max 500 Min 1",
+              "maximum": 500,
               "minimum": 1,
               "type": "integer",
-              "description": "How many items to return. If no limit is given, returns all matching data. Min: 1.",
+              "description": "How many items to return. Max: 500. Min: 1. Returns up to 500 when omitted.",
+              "default": 500,
               "example": 10
             }
           }
@@ -19829,7 +19840,9 @@
             "in": "query",
             "description": "",
             "schema": {
+              "maximum": 500,
               "type": "integer",
+              "description": "How many items to return. Default: 50. Max: 500.",
               "default": 50
             }
           },
@@ -20102,10 +20115,13 @@
             "in": "query",
             "description": "",
             "schema": {
+              "title": "Default 50, Max 500 Min 1",
               "maximum": 500,
               "minimum": 1,
               "type": "integer",
-              "default": 100
+              "description": "How many items to return. Default: 50. Max: 500. Min: 1.",
+              "default": 50,
+              "example": 10
             }
           },
           {
@@ -20299,7 +20315,13 @@
             "in": "query",
             "description": "",
             "schema": {
-              "type": "integer"
+              "title": "Default 50, Max 500 Min 1",
+              "maximum": 500,
+              "minimum": 1,
+              "type": "integer",
+              "description": "How many items to return. Default: 50. Max: 500. Min: 1.",
+              "default": 50,
+              "example": 10
             }
           },
           {
@@ -20398,7 +20420,13 @@
             "in": "query",
             "description": "",
             "schema": {
-              "type": "integer"
+              "title": "Default 50, Max 500 Min 1",
+              "maximum": 500,
+              "minimum": 1,
+              "type": "integer",
+              "description": "How many items to return. Default: 50. Max: 500. Min: 1.",
+              "default": 50,
+              "example": 10
             }
           },
           {
@@ -20497,7 +20525,13 @@
             "in": "query",
             "description": "",
             "schema": {
-              "type": "integer"
+              "title": "Default 50, Max 500 Min 1",
+              "maximum": 500,
+              "minimum": 1,
+              "type": "integer",
+              "description": "How many items to return. Default: 50. Max: 500. Min: 1.",
+              "default": 50,
+              "example": 10
             }
           },
           {
@@ -20614,7 +20648,13 @@
             "in": "query",
             "description": "",
             "schema": {
-              "type": "integer"
+              "title": "Default 50, Max 500 Min 1",
+              "maximum": 500,
+              "minimum": 1,
+              "type": "integer",
+              "description": "How many items to return. Default: 50. Max: 500. Min: 1.",
+              "default": 50,
+              "example": 10
             }
           },
           {
@@ -20704,7 +20744,13 @@
             "in": "query",
             "description": "",
             "schema": {
-              "type": "integer"
+              "title": "Default 50, Max 500 Min 1",
+              "maximum": 500,
+              "minimum": 1,
+              "type": "integer",
+              "description": "How many items to return. Default: 50. Max: 500. Min: 1.",
+              "default": 50,
+              "example": 10
             }
           },
           {
@@ -23660,10 +23706,11 @@
             "in": "query",
             "description": "",
             "schema": {
-              "title": "Seasonality Performers Limit",
+              "title": "Default 50 Max 50 Min 1",
+              "maximum": 50,
               "minimum": 1,
               "type": "integer",
-              "description": "How many items to return. Default: 50. Min: 1.",
+              "description": "How many items to return. Default: 50. Max: 50. Min: 1.",
               "default": 50,
               "example": 10
             }
@@ -24067,10 +24114,10 @@
             "description": "",
             "schema": {
               "maximum": 500,
-              "minimum": 0,
+              "minimum": 50,
               "type": "integer",
-              "description": "The limit of results. Default: 100. Max: 500. Min: 0.",
-              "default": 100,
+              "description": "The limit of results. Default: 50. Max: 500. Min: 50.",
+              "default": 50,
               "example": 125
             }
           },
@@ -28173,10 +28220,12 @@
             "in": "query",
             "description": "",
             "schema": {
-              "title": "Min Limit 1",
+              "title": "Default 50, Max 500 Min 1",
+              "maximum": 500,
               "minimum": 1,
               "type": "integer",
-              "description": "How many items to return. If no limit is given, returns all matching data. Min: 1.",
+              "description": "How many items to return. Default: 50. Max: 500. Min: 1.",
+              "default": 50,
               "example": 10
             }
           },
@@ -28481,7 +28530,7 @@
           {
             "name": "limit",
             "in": "query",
-            "description": "How many enriched rows to return when \u0060greeks=true\u0060. Max: 500. Min: 1. Returns up to 500 when omitted.",
+            "description": "How many enriched rows to return. Applies only when \u0060greeks=true\u0060 and is ignored otherwise. Max: 500. Min: 1. Returns up to 500 when omitted.",
             "schema": {
               "title": "Default 500 Max 500 Min 1",
               "maximum": 500,
@@ -29876,12 +29925,12 @@
             "in": "query",
             "description": "",
             "schema": {
-              "title": "Default 500 Max 500 Min 1",
+              "title": "Default 50, Max 500 Min 1",
               "maximum": 500,
               "minimum": 1,
               "type": "integer",
-              "description": "How many items to return. Max: 500. Min: 1. Returns up to 500 when omitted.",
-              "default": 500,
+              "description": "How many items to return. Default: 50. Max: 500. Min: 1.",
+              "default": 50,
               "example": 10
             }
           },
@@ -70596,6 +70645,15 @@
       "default": 50,
       "example": 10
     },
+    "Default50Max50Min1": {
+      "title": "Default 50 Max 50 Min 1",
+      "maximum": 50,
+      "minimum": 1,
+      "type": "integer",
+      "description": "How many items to return. Default: 50. Max: 50. Min: 1.",
+      "default": 50,
+      "example": 10
+    },
     "Default50Max500Min1": {
       "title": "Default 50, Max 500 Min 1",
       "maximum": 500,
@@ -72150,13 +72208,6 @@
       "description": "The minimum days until the next earnings report.",
       "example": 5
     },
-    "MinLimit1": {
-      "title": "Min Limit 1",
-      "minimum": 1,
-      "type": "integer",
-      "description": "How many items to return. If no limit is given, returns all matching data. Min: 1.",
-      "example": 10
-    },
     "MinMarketcap": {
       "title": "Min Marketcap",
       "minimum": 0,
@@ -73441,14 +73492,6 @@
       "type": "string",
       "description": "The opening stock price of the ticker for the month.",
       "example": "182.91"
-    },
-    "SeasonalityPerformersLimit": {
-      "title": "Seasonality Performers Limit",
-      "minimum": 1,
-      "type": "integer",
-      "description": "How many items to return. Default: 50. Min: 1.",
-      "default": 50,
-      "example": 10
     },
     "SeasonalityPositiveClosesCount": {
       "title": "Seasonality Positive Closes Count",

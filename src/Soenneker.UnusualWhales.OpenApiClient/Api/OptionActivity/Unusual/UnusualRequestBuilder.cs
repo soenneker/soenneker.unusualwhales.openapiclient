@@ -126,9 +126,10 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Api.OptionActivity.Unusual
             public global::Soenneker.UnusualWhales.OpenApiClient.Models.SingleIssueType[] IssueTypes { get; set; }
             #pragma warning restore CS1591
 #endif
-            /// <summary>How many items to return. Defaults to 100. Max 200.</summary>
+            #pragma warning disable CS1591
             [QueryParameter("limit")]
             public int? Limit { get; set; }
+            #pragma warning restore CS1591
             /// <summary>The maximum days to expiry.</summary>
             [QueryParameter("max_dte")]
             public int? MaxDte { get; set; }
