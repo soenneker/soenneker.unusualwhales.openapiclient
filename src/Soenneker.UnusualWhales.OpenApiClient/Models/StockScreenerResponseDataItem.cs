@@ -310,6 +310,8 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
             else if (parseNode.GetChildNode("one_year_perc") is { } nullNodeOneYearPerc && nullNodeOneYearPerc.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OneYearPerc = null;
             if (parseNode.GetChildNode("open") is null) { _explicitNullValueOpen = default!; _explicitNullProperties?.Remove("open"); }
             else if (parseNode.GetChildNode("open") is { } nullNodeOpen && nullNodeOpen.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Open = null;
+            if (parseNode.GetChildNode("postmarket_close") is null) { _explicitNullValuePostmarketClose = default!; _explicitNullProperties?.Remove("postmarket_close"); }
+            else if (parseNode.GetChildNode("postmarket_close") is { } nullNodePostmarketClose && nullNodePostmarketClose.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PostmarketClose = null;
             if (parseNode.GetChildNode("prev_call_oi") is null) { _explicitNullValuePrevCallOi = default!; _explicitNullProperties?.Remove("prev_call_oi"); }
             else if (parseNode.GetChildNode("prev_call_oi") is { } nullNodePrevCallOi && nullNodePrevCallOi.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PrevCallOi = null;
             if (parseNode.GetChildNode("prev_call_volume") is null) { _explicitNullValuePrevCallVolume = default!; _explicitNullProperties?.Remove("prev_call_volume"); }
@@ -340,6 +342,8 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
             else if (parseNode.GetChildNode("quote_time") is { } nullNodeQuoteTime && nullNodeQuoteTime.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) QuoteTime = null;
             if (parseNode.GetChildNode("realized_volatility") is null) { _explicitNullValueRealizedVolatility = default!; _explicitNullProperties?.Remove("realized_volatility"); }
             else if (parseNode.GetChildNode("realized_volatility") is { } nullNodeRealizedVolatility && nullNodeRealizedVolatility.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RealizedVolatility = null;
+            if (parseNode.GetChildNode("regular_close") is null) { _explicitNullValueRegularClose = default!; _explicitNullProperties?.Remove("regular_close"); }
+            else if (parseNode.GetChildNode("regular_close") is { } nullNodeRegularClose && nullNodeRegularClose.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RegularClose = null;
             if (parseNode.GetChildNode("relative_volume") is null) { _explicitNullValueRelativeVolume = default!; _explicitNullProperties?.Remove("relative_volume"); }
             else if (parseNode.GetChildNode("relative_volume") is { } nullNodeRelativeVolume && nullNodeRelativeVolume.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RelativeVolume = null;
             if (parseNode.GetChildNode("rsi_14") is null) { _explicitNullValueRsi14 = default!; _explicitNullProperties?.Remove("rsi_14"); }
@@ -1559,6 +1563,16 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
         public string Open { get => _explicitNullValueOpen; set { _explicitNullValueOpen = value; AdditionalData?.Remove("open"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("open"); else _explicitNullProperties?.Remove("open"); } }
         private string _explicitNullValueOpen = default!;
 #endif
+        /// <summary>Latest postmarket trade price, in the instrument&apos;s quoted price units. Once the row&apos;s date has a postmarket trade, this is the date&apos;s latest postmarket trade, which is its postmarket close after 20:00 New York time. Before that, as in the overnight, premarket and regular sessions, this is the postmarket close of the prior available screener state. Null when that state has no postmarket trade either, and for rows of past dates. May be null when index-price access rules hide prices.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PostmarketClose { get => _explicitNullValuePostmarketClose; set { _explicitNullValuePostmarketClose = value; AdditionalData?.Remove("postmarket_close"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("postmarket_close"); else _explicitNullProperties?.Remove("postmarket_close"); } }
+        private string? _explicitNullValuePostmarketClose = default!;
+#nullable restore
+#else
+        public string PostmarketClose { get => _explicitNullValuePostmarketClose; set { _explicitNullValuePostmarketClose = value; AdditionalData?.Remove("postmarket_close"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("postmarket_close"); else _explicitNullProperties?.Remove("postmarket_close"); } }
+        private string _explicitNullValuePostmarketClose = default!;
+#endif
         /// <summary>Call open interest from the previous trading-date state.</summary>
         public long? PrevCallOi { get => _explicitNullValuePrevCallOi; set { _explicitNullValuePrevCallOi = value; AdditionalData?.Remove("prev_call_oi"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("prev_call_oi"); else _explicitNullProperties?.Remove("prev_call_oi"); } }
         private long? _explicitNullValuePrevCallOi = default!;
@@ -1638,6 +1652,16 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
 #else
         public string RealizedVolatility { get => _explicitNullValueRealizedVolatility; set { _explicitNullValueRealizedVolatility = value; AdditionalData?.Remove("realized_volatility"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("realized_volatility"); else _explicitNullProperties?.Remove("realized_volatility"); } }
         private string _explicitNullValueRealizedVolatility = default!;
+#endif
+        /// <summary>Latest regular-session trade price on the row&apos;s date, in the instrument&apos;s quoted price units. Once the regular session has ended, this is the date&apos;s regular close, while close moves with postmarket trades. Null before the date&apos;s first regular-session trade, as in the overnight and premarket sessions. May be null when index-price access rules hide prices.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? RegularClose { get => _explicitNullValueRegularClose; set { _explicitNullValueRegularClose = value; AdditionalData?.Remove("regular_close"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("regular_close"); else _explicitNullProperties?.Remove("regular_close"); } }
+        private string? _explicitNullValueRegularClose = default!;
+#nullable restore
+#else
+        public string RegularClose { get => _explicitNullValueRegularClose; set { _explicitNullValueRegularClose = value; AdditionalData?.Remove("regular_close"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("regular_close"); else _explicitNullProperties?.Remove("regular_close"); } }
+        private string _explicitNullValueRegularClose = default!;
 #endif
         /// <summary>Trading-date share volume divided by avg30_volume. A value of 1 equals the average. Null when the average is zero or an input is missing.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -2005,7 +2029,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(203)
+            return new Dictionary<string, Action<IParseNode>>(205)
             {
                 { "adx_14", n => { Adx14 = n.GetDoubleValue(); } },
                 { "aroon_14_down", n => { Aroon14Down = n.GetDoubleValue(); } },
@@ -2153,6 +2177,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
                 { "one_year_close", n => { OneYearClose = n.GetStringValue(); } },
                 { "one_year_perc", n => { OneYearPerc = n.GetStringValue(); } },
                 { "open", n => { Open = n.GetStringValue(); } },
+                { "postmarket_close", n => { PostmarketClose = n.GetStringValue(); } },
                 { "prev_call_oi", n => { PrevCallOi = n.GetLongValue(); } },
                 { "prev_call_volume", n => { PrevCallVolume = n.GetLongValue(); } },
                 { "prev_close", n => { PrevClose = n.GetStringValue(); } },
@@ -2168,6 +2193,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
                 { "put_volume_mid_side", n => { PutVolumeMidSide = n.GetLongValue(); } },
                 { "quote_time", n => { QuoteTime = n.GetLongValue(); } },
                 { "realized_volatility", n => { RealizedVolatility = n.GetStringValue(); } },
+                { "regular_close", n => { RegularClose = n.GetStringValue(); } },
                 { "relative_volume", n => { RelativeVolume = n.GetStringValue(); } },
                 { "rsi_14", n => { Rsi14 = n.GetDoubleValue(); } },
                 { "rv_1d_last_12q", n => { Rv1dLast12q = n.GetStringValue(); } },
@@ -2365,6 +2391,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
             writer.WriteStringValue("one_year_close", OneYearClose);
             writer.WriteStringValue("one_year_perc", OneYearPerc);
             writer.WriteStringValue("open", Open);
+            writer.WriteStringValue("postmarket_close", PostmarketClose);
             writer.WriteLongValue("prev_call_oi", PrevCallOi);
             writer.WriteLongValue("prev_call_volume", PrevCallVolume);
             writer.WriteStringValue("prev_close", PrevClose);
@@ -2380,6 +2407,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
             writer.WriteLongValue("put_volume_mid_side", PutVolumeMidSide);
             writer.WriteLongValue("quote_time", QuoteTime);
             writer.WriteStringValue("realized_volatility", RealizedVolatility);
+            writer.WriteStringValue("regular_close", RegularClose);
             writer.WriteStringValue("relative_volume", RelativeVolume);
             writer.WriteDoubleValue("rsi_14", Rsi14);
             writer.WriteStringValue("rv_1d_last_12q", Rv1dLast12q);
