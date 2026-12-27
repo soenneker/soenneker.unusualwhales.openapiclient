@@ -276,7 +276,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
         /// <summary>The amount of volume that happened as part of a multileg trade with another contract.This can be spreads/rolls/condors/butterflies and more.</summary>
         public int? MultiVol { get => _explicitNullValueMultiVol; set { _explicitNullValueMultiVol = value; AdditionalData?.Remove("multi_vol"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("multi_vol"); else _explicitNullProperties?.Remove("multi_vol"); } }
         private int? _explicitNullValueMultiVol = default!;
-        /// <summary>The National Best Bid and Offer (NBBO) ask price at the time of the trade.</summary>
+        /// <summary>The National Best Bid and Offer (NBBO) ask price at the time of the trade. `null` when the contract had no ask quote yet when the trade executed. The WebSocket `option_trades` channel sends an empty string instead.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? NbboAsk { get => _explicitNullValueNbboAsk; set { _explicitNullValueNbboAsk = value; AdditionalData?.Remove("nbbo_ask"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("nbbo_ask"); else _explicitNullProperties?.Remove("nbbo_ask"); } }
@@ -292,7 +292,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
         /// <summary>The last update time for the NBBO ask quote as an ISO 8601 UTC timestamp. `null` when quote metadata is unavailable. The WebSocket `option_trades` channel represents this field as Unix epoch milliseconds instead.</summary>
         public DateTimeOffset? NbboAskTime { get => _explicitNullValueNbboAskTime; set { _explicitNullValueNbboAskTime = value; AdditionalData?.Remove("nbbo_ask_time"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("nbbo_ask_time"); else _explicitNullProperties?.Remove("nbbo_ask_time"); } }
         private DateTimeOffset? _explicitNullValueNbboAskTime = default!;
-        /// <summary>The National Best Bid and Offer (NBBO) bid price at the time of the trade.</summary>
+        /// <summary>The National Best Bid and Offer (NBBO) bid price at the time of the trade. `null` when the contract had no bid quote yet when the trade executed. The WebSocket `option_trades` channel sends an empty string instead.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? NbboBid { get => _explicitNullValueNbboBid; set { _explicitNullValueNbboBid = value; AdditionalData?.Remove("nbbo_bid"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("nbbo_bid"); else _explicitNullProperties?.Remove("nbbo_bid"); } }

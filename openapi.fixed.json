@@ -46780,6 +46780,13 @@
           }
         }
       },
+      "NbboAsk": {
+        "title": "NBBO Ask",
+        "type": "string",
+        "description": "The National Best Bid and Offer (NBBO) ask price at the time of the trade. \u0060null\u0060 when the contract had no ask quote yet when the trade executed. The WebSocket \u0060option_trades\u0060 channel sends an empty string instead.",
+        "nullable": true,
+        "example": "21.60"
+      },
       "NbboAskSize": {
         "title": "NBBO Ask Size",
         "type": "integer",
@@ -46795,6 +46802,13 @@
         "format": "date-time",
         "nullable": true,
         "example": "2024-08-21T13:50:52.274302Z"
+      },
+      "NbboBid": {
+        "title": "NBBO Bid",
+        "type": "string",
+        "description": "The National Best Bid and Offer (NBBO) bid price at the time of the trade. \u0060null\u0060 when the contract had no bid quote yet when the trade executed. The WebSocket \u0060option_trades\u0060 channel sends an empty string instead.",
+        "nullable": true,
+        "example": "21.45"
       },
       "NbboBidSize": {
         "title": "NBBO Bid Size",
@@ -48695,10 +48709,7 @@
             "example": 7486
           },
           "nbbo_ask": {
-            "title": "NBBO Ask",
-            "type": "string",
-            "description": "The National Best Bid and Offer (NBBO) ask price at the time of the trade.",
-            "example": "21.60"
+            "$ref": "#/components/schemas/NbboAsk"
           },
           "nbbo_ask_size": {
             "$ref": "#/components/schemas/NbboAskSize"
@@ -48707,10 +48718,7 @@
             "$ref": "#/components/schemas/NbboAskTime"
           },
           "nbbo_bid": {
-            "title": "NBBO Bid",
-            "type": "string",
-            "description": "The National Best Bid and Offer (NBBO) bid price at the time of the trade.",
-            "example": "21.45"
+            "$ref": "#/components/schemas/NbboBid"
           },
           "nbbo_bid_size": {
             "$ref": "#/components/schemas/NbboBidSize"
@@ -72299,18 +72307,6 @@
           }
         ]
       }
-    },
-    "NbboAsk": {
-      "title": "NBBO Ask",
-      "type": "string",
-      "description": "The National Best Bid and Offer (NBBO) ask price at the time of the trade.",
-      "example": "21.60"
-    },
-    "NbboBid": {
-      "title": "NBBO Bid",
-      "type": "string",
-      "description": "The National Best Bid and Offer (NBBO) bid price at the time of the trade.",
-      "example": "21.45"
     },
     "Name": {
       "title": "Name",

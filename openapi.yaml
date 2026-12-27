@@ -10821,8 +10821,9 @@ components:
       title: Multi-Leg Trades Response
       type: object
     NBBO Ask:
-      description: The National Best Bid and Offer (NBBO) ask price at the time of the trade.
+      description: The National Best Bid and Offer (NBBO) ask price at the time of the trade. `null` when the contract had no ask quote yet when the trade executed. The WebSocket `option_trades` channel sends an empty string instead.
       example: '21.60'
+      nullable: true
       title: NBBO Ask
       type: string
     NBBO Ask Size:
@@ -10840,8 +10841,9 @@ components:
       title: NBBO Ask Time
       type: string
     NBBO Bid:
-      description: The National Best Bid and Offer (NBBO) bid price at the time of the trade.
+      description: The National Best Bid and Offer (NBBO) bid price at the time of the trade. `null` when the contract had no bid quote yet when the trade executed. The WebSocket `option_trades` channel sends an empty string instead.
       example: '21.45'
+      nullable: true
       title: NBBO Bid
       type: string
     NBBO Bid Size:
