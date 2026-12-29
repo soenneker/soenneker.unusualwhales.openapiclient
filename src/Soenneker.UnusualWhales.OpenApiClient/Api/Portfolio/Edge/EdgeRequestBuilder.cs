@@ -34,7 +34,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Api.Portfolio.Edge
         {
         }
         /// <summary>
-        /// Returns closed-trade results of the user overall and broken down by calls, puts and stocks, long and short, ticker, option strategy, holding period, entry conditions and hour opened, with win rate, profit factor and expectancy per group. The range is limited to fifteen years.Returns only the Trading Journal accounts of the user that owns the API token. That user needs a Basic, Advanced, Max or professional plan on unusualwhales.com, otherwise the endpoint returns 403. Accounts are linked in the Trading Journal on unusualwhales.com, so a token whose owner has such a plan but has linked no accounts gets an empty result.
+        /// Returns closed-trade results of the user overall and broken down by calls, puts and stocks, long and short, ticker, option strategy, holding period, entry conditions and hour opened, with win rate, profit factor and expectancy per group. The range is limited to fifteen years.Returns only the Trading Journal accounts of the user that owns the API token. Accounts are added in the Trading Journal on unusualwhales.com, so a token whose owner has no accounts there gets an empty result.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.UnusualWhales.OpenApiClient.Models.PortfolioEdge"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -67,7 +67,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Api.Portfolio.Edge
             return await RequestAdapter.SendAsync<global::Soenneker.UnusualWhales.OpenApiClient.Models.PortfolioEdge>(requestInfo, global::Soenneker.UnusualWhales.OpenApiClient.Models.PortfolioEdge.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Returns closed-trade results of the user overall and broken down by calls, puts and stocks, long and short, ticker, option strategy, holding period, entry conditions and hour opened, with win rate, profit factor and expectancy per group. The range is limited to fifteen years.Returns only the Trading Journal accounts of the user that owns the API token. That user needs a Basic, Advanced, Max or professional plan on unusualwhales.com, otherwise the endpoint returns 403. Accounts are linked in the Trading Journal on unusualwhales.com, so a token whose owner has such a plan but has linked no accounts gets an empty result.
+        /// Returns closed-trade results of the user overall and broken down by calls, puts and stocks, long and short, ticker, option strategy, holding period, entry conditions and hour opened, with win rate, profit factor and expectancy per group. The range is limited to fifteen years.Returns only the Trading Journal accounts of the user that owns the API token. Accounts are added in the Trading Journal on unusualwhales.com, so a token whose owner has no accounts there gets an empty result.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -95,7 +95,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Api.Portfolio.Edge
             return new global::Soenneker.UnusualWhales.OpenApiClient.Api.Portfolio.Edge.EdgeRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Returns closed-trade results of the user overall and broken down by calls, puts and stocks, long and short, ticker, option strategy, holding period, entry conditions and hour opened, with win rate, profit factor and expectancy per group. The range is limited to fifteen years.Returns only the Trading Journal accounts of the user that owns the API token. That user needs a Basic, Advanced, Max or professional plan on unusualwhales.com, otherwise the endpoint returns 403. Accounts are linked in the Trading Journal on unusualwhales.com, so a token whose owner has such a plan but has linked no accounts gets an empty result.
+        /// Returns closed-trade results of the user overall and broken down by calls, puts and stocks, long and short, ticker, option strategy, holding period, entry conditions and hour opened, with win rate, profit factor and expectancy per group. The range is limited to fifteen years.Returns only the Trading Journal accounts of the user that owns the API token. Accounts are added in the Trading Journal on unusualwhales.com, so a token whose owner has no accounts there gets an empty result.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class EdgeRequestBuilderGetQueryParameters 

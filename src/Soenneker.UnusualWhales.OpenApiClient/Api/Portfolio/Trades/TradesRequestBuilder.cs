@@ -34,7 +34,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Api.Portfolio.Trades
         {
         }
         /// <summary>
-        /// Returns the closed stock and option trades of the user between `from` and `to`, with totals such as win rate, profit factor and expectancy over every matching trade. Fills that close the same position on the same day form one trade.Returns only the Trading Journal accounts of the user that owns the API token. That user needs a Basic, Advanced, Max or professional plan on unusualwhales.com, otherwise the endpoint returns 403. Accounts are linked in the Trading Journal on unusualwhales.com, so a token whose owner has such a plan but has linked no accounts gets an empty result.
+        /// Returns the closed stock and option trades of the user between `from` and `to`, with totals such as win rate, profit factor and expectancy over every matching trade. Fills that close the same position on the same day form one trade.Returns only the Trading Journal accounts of the user that owns the API token. Accounts are added in the Trading Journal on unusualwhales.com, so a token whose owner has no accounts there gets an empty result.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.UnusualWhales.OpenApiClient.Models.PortfolioTrades"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -67,7 +67,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Api.Portfolio.Trades
             return await RequestAdapter.SendAsync<global::Soenneker.UnusualWhales.OpenApiClient.Models.PortfolioTrades>(requestInfo, global::Soenneker.UnusualWhales.OpenApiClient.Models.PortfolioTrades.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Returns the closed stock and option trades of the user between `from` and `to`, with totals such as win rate, profit factor and expectancy over every matching trade. Fills that close the same position on the same day form one trade.Returns only the Trading Journal accounts of the user that owns the API token. That user needs a Basic, Advanced, Max or professional plan on unusualwhales.com, otherwise the endpoint returns 403. Accounts are linked in the Trading Journal on unusualwhales.com, so a token whose owner has such a plan but has linked no accounts gets an empty result.
+        /// Returns the closed stock and option trades of the user between `from` and `to`, with totals such as win rate, profit factor and expectancy over every matching trade. Fills that close the same position on the same day form one trade.Returns only the Trading Journal accounts of the user that owns the API token. Accounts are added in the Trading Journal on unusualwhales.com, so a token whose owner has no accounts there gets an empty result.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -95,7 +95,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Api.Portfolio.Trades
             return new global::Soenneker.UnusualWhales.OpenApiClient.Api.Portfolio.Trades.TradesRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Returns the closed stock and option trades of the user between `from` and `to`, with totals such as win rate, profit factor and expectancy over every matching trade. Fills that close the same position on the same day form one trade.Returns only the Trading Journal accounts of the user that owns the API token. That user needs a Basic, Advanced, Max or professional plan on unusualwhales.com, otherwise the endpoint returns 403. Accounts are linked in the Trading Journal on unusualwhales.com, so a token whose owner has such a plan but has linked no accounts gets an empty result.
+        /// Returns the closed stock and option trades of the user between `from` and `to`, with totals such as win rate, profit factor and expectancy over every matching trade. Fills that close the same position on the same day form one trade.Returns only the Trading Journal accounts of the user that owns the API token. Accounts are added in the Trading Journal on unusualwhales.com, so a token whose owner has no accounts there gets an empty result.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class TradesRequestBuilderGetQueryParameters 
