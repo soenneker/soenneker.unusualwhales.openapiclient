@@ -35,11 +35,13 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
             else if (parseNode.GetChildNode("support_email") is { } nullNodeSupportEmail && nullNodeSupportEmail.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SupportEmail = null;
             if (parseNode.GetChildNode("token_url") is null) { _explicitNullValueTokenUrl = default!; _explicitNullProperties?.Remove("token_url"); }
             else if (parseNode.GetChildNode("token_url") is { } nullNodeTokenUrl && nullNodeTokenUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TokenUrl = null;
+            if (parseNode.GetChildNode("upgrade_url") is null) { _explicitNullValueUpgradeUrl = default!; _explicitNullProperties?.Remove("upgrade_url"); }
+            else if (parseNode.GetChildNode("upgrade_url") is { } nullNodeUpgradeUrl && nullNodeUpgradeUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UpgradeUrl = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Which entitlement is missing. `missing_access` means the token is restricted to a set of routes that excludes the requested one. `historic_data_access_missing` means a date in the request predates the earliest date the token may query. `advanced_tier_required`, `futures_access_required`, `politics_scope_required` and `volatility_scope_required` each mean the endpoint needs a subscription tier or data add-on the account does not have. `admin_required` means the endpoint is internal to Unusual Whales.</summary>
+        /// <summary>Which entitlement is missing. `missing_access` means the token is restricted to a set of routes that excludes the requested one. `historic_data_access_missing` means a date in the request predates the earliest date the token may query. `advanced_tier_required`, `futures_access_required`, `politics_scope_required` and `volatility_scope_required` each mean the endpoint needs a subscription tier or data add-on the account does not have. `api_feature_access_required` means the account&apos;s plan does not include GEX or prediction market data. The stock screener returns it when a parameter names a `gex_*` field. `admin_required` means the endpoint is internal to Unusual Whales.</summary>
         public global::Soenneker.UnusualWhales.OpenApiClient.Models.ForbiddenErrorCode? Code { get => _explicitNullValueCode; set { _explicitNullValueCode = value; AdditionalData?.Remove("code"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("code"); else _explicitNullProperties?.Remove("code"); } }
         private global::Soenneker.UnusualWhales.OpenApiClient.Models.ForbiddenErrorCode? _explicitNullValueCode = default!;
         /// <summary>Where to read this API documentation.</summary>
@@ -100,6 +102,16 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
         public string TokenUrl { get => _explicitNullValueTokenUrl; set { _explicitNullValueTokenUrl = value; AdditionalData?.Remove("token_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("token_url"); else _explicitNullProperties?.Remove("token_url"); } }
         private string _explicitNullValueTokenUrl = default!;
 #endif
+        /// <summary>Present only when `code` is `api_feature_access_required`. Where to upgrade the API plan.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? UpgradeUrl { get => _explicitNullValueUpgradeUrl; set { _explicitNullValueUpgradeUrl = value; AdditionalData?.Remove("upgrade_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("upgrade_url"); else _explicitNullProperties?.Remove("upgrade_url"); } }
+        private string? _explicitNullValueUpgradeUrl = default!;
+#nullable restore
+#else
+        public string UpgradeUrl { get => _explicitNullValueUpgradeUrl; set { _explicitNullValueUpgradeUrl = value; AdditionalData?.Remove("upgrade_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("upgrade_url"); else _explicitNullProperties?.Remove("upgrade_url"); } }
+        private string _explicitNullValueUpgradeUrl = default!;
+#endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.UnusualWhales.OpenApiClient.Models.ForbiddenError"/> and sets the default values.
         /// </summary>
@@ -123,7 +135,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(8)
+            return new Dictionary<string, Action<IParseNode>>(9)
             {
                 { "code", n => { var parsed = n.GetEnumValue<global::Soenneker.UnusualWhales.OpenApiClient.Models.ForbiddenErrorCode>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueCode = default; _explicitNullProperties?.Remove("code"); AdditionalData["code"] = unknown; } else { Code = parsed; AdditionalData.Remove("code"); } } },
                 { "documentation_url", n => { DocumentationUrl = n.GetStringValue(); } },
@@ -133,6 +145,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
                 { "retryable", n => { Retryable = n.GetBoolValue(); } },
                 { "support_email", n => { SupportEmail = n.GetStringValue(); } },
                 { "token_url", n => { TokenUrl = n.GetStringValue(); } },
+                { "upgrade_url", n => { UpgradeUrl = n.GetStringValue(); } },
             };
         }
         /// <summary>
@@ -150,6 +163,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
             writer.WriteBoolValue("retryable", Retryable);
             writer.WriteStringValue("support_email", SupportEmail);
             writer.WriteStringValue("token_url", TokenUrl);
+            writer.WriteStringValue("upgrade_url", UpgradeUrl);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

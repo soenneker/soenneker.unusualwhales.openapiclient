@@ -2,6 +2,7 @@
 #pragma warning disable CS0618
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
+using Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Wallet.Item.Bots;
 using Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Wallet.Item.Stats;
 using Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Wallet.Item.Trades;
 using System.Collections.Generic;
@@ -16,6 +17,11 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Wallet.Item
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WithWalletItemRequestBuilder : BaseRequestBuilder
     {
+        /// <summary>The bots property</summary>
+        public global::Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Wallet.Item.Bots.BotsRequestBuilder Bots
+        {
+            get => new global::Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Wallet.Item.Bots.BotsRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The stats property</summary>
         public global::Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Wallet.Item.Stats.StatsRequestBuilder Stats
         {

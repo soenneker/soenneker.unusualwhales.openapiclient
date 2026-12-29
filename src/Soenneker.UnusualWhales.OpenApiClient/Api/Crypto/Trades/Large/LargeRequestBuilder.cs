@@ -34,7 +34,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Trades.Large
         {
         }
         /// <summary>
-        /// Returns Solana swaps worth at least `min_usd` across all tokens.Pass either `next_token`, or `before` with an optional `before_tx`, or both `from` and `to`. Each response has a `next_token` while more trades are available. A page holds every trade of the transaction it ends on, so it can hold more than `limit` trades.
+        /// Returns Solana swaps worth at least `min_usd` across all tokens.Without `next_token`, `before`, `before_tx`, `from` and `to`, it returns the latest swaps, newest first.Pass either `next_token`, or `before` with an optional `before_tx`, or both `from` and `to`. Each response has a `next_token` while more trades are available. A page holds every trade of the transaction it ends on, so it can hold more than `limit` trades.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.UnusualWhales.OpenApiClient.Models.CryptoTransactionsListResponse"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -67,7 +67,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Trades.Large
             return await RequestAdapter.SendAsync<global::Soenneker.UnusualWhales.OpenApiClient.Models.CryptoTransactionsListResponse>(requestInfo, global::Soenneker.UnusualWhales.OpenApiClient.Models.CryptoTransactionsListResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Returns Solana swaps worth at least `min_usd` across all tokens.Pass either `next_token`, or `before` with an optional `before_tx`, or both `from` and `to`. Each response has a `next_token` while more trades are available. A page holds every trade of the transaction it ends on, so it can hold more than `limit` trades.
+        /// Returns Solana swaps worth at least `min_usd` across all tokens.Without `next_token`, `before`, `before_tx`, `from` and `to`, it returns the latest swaps, newest first.Pass either `next_token`, or `before` with an optional `before_tx`, or both `from` and `to`. Each response has a `next_token` while more trades are available. A page holds every trade of the transaction it ends on, so it can hold more than `limit` trades.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -95,7 +95,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Trades.Large
             return new global::Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Trades.Large.LargeRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Returns Solana swaps worth at least `min_usd` across all tokens.Pass either `next_token`, or `before` with an optional `before_tx`, or both `from` and `to`. Each response has a `next_token` while more trades are available. A page holds every trade of the transaction it ends on, so it can hold more than `limit` trades.
+        /// Returns Solana swaps worth at least `min_usd` across all tokens.Without `next_token`, `before`, `before_tx`, `from` and `to`, it returns the latest swaps, newest first.Pass either `next_token`, or `before` with an optional `before_tx`, or both `from` and `to`. Each response has a `next_token` while more trades are available. A page holds every trade of the transaction it ends on, so it can hold more than `limit` trades.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class LargeRequestBuilderGetQueryParameters 

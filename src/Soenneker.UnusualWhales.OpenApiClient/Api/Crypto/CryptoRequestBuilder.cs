@@ -2,12 +2,16 @@
 #pragma warning disable CS0618
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
+using Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Arbitrages;
+using Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Bots;
 using Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Candles;
 using Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Item;
+using Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.LaunchBuys;
 using Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.List_tokens;
 using Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Options;
 using Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Pool;
 using Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Pools;
+using Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Sandwiches;
 using Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Token;
 using Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Trades;
 using Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Wallet;
@@ -26,10 +30,25 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Api.Crypto
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class CryptoRequestBuilder : BaseRequestBuilder
     {
+        /// <summary>The arbitrages property</summary>
+        public global::Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Arbitrages.ArbitragesRequestBuilder Arbitrages
+        {
+            get => new global::Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Arbitrages.ArbitragesRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The bots property</summary>
+        public global::Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Bots.BotsRequestBuilder Bots
+        {
+            get => new global::Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Bots.BotsRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The candles property</summary>
         public global::Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Candles.CandlesRequestBuilder Candles
         {
             get => new global::Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Candles.CandlesRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The launchBuys property</summary>
+        public global::Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.LaunchBuys.LaunchBuysRequestBuilder LaunchBuys
+        {
+            get => new global::Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.LaunchBuys.LaunchBuysRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The list_tokens property</summary>
         public global::Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.List_tokens.List_tokensRequestBuilder List_tokens
@@ -50,6 +69,11 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Api.Crypto
         public global::Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Pools.PoolsRequestBuilder Pools
         {
             get => new global::Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Pools.PoolsRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The sandwiches property</summary>
+        public global::Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Sandwiches.SandwichesRequestBuilder Sandwiches
+        {
+            get => new global::Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Sandwiches.SandwichesRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The token property</summary>
         public global::Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Token.TokenRequestBuilder Token

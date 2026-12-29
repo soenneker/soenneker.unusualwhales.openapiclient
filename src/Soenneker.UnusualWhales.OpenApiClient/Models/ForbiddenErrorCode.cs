@@ -3,7 +3,7 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.UnusualWhales.OpenApiClient.Models
 {
-    /// <summary>Which entitlement is missing. `missing_access` means the token is restricted to a set of routes that excludes the requested one. `historic_data_access_missing` means a date in the request predates the earliest date the token may query. `advanced_tier_required`, `futures_access_required`, `politics_scope_required` and `volatility_scope_required` each mean the endpoint needs a subscription tier or data add-on the account does not have. `admin_required` means the endpoint is internal to Unusual Whales.</summary>
+    /// <summary>Which entitlement is missing. `missing_access` means the token is restricted to a set of routes that excludes the requested one. `historic_data_access_missing` means a date in the request predates the earliest date the token may query. `advanced_tier_required`, `futures_access_required`, `politics_scope_required` and `volatility_scope_required` each mean the endpoint needs a subscription tier or data add-on the account does not have. `api_feature_access_required` means the account&apos;s plan does not include GEX or prediction market data. The stock screener returns it when a parameter names a `gex_*` field. `admin_required` means the endpoint is internal to Unusual Whales.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum ForbiddenErrorCode
     {
@@ -30,6 +30,10 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
         [EnumMember(Value = "volatility_scope_required")]
         #pragma warning disable CS1591
         VolatilityScopeRequired,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "api_feature_access_required")]
+        #pragma warning disable CS1591
+        ApiFeatureAccessRequired,
         #pragma warning restore CS1591
         [EnumMember(Value = "admin_required")]
         #pragma warning disable CS1591
