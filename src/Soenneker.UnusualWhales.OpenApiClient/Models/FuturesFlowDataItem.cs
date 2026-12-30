@@ -47,6 +47,8 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
             else if (parseNode.GetChildNode("nbbo_bid") is { } nullNodeNbboBid && nullNodeNbboBid.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) NbboBid = null;
             if (parseNode.GetChildNode("nbbo_bid_display") is null) { _explicitNullValueNbboBidDisplay = default!; _explicitNullProperties?.Remove("nbbo_bid_display"); }
             else if (parseNode.GetChildNode("nbbo_bid_display") is { } nullNodeNbboBidDisplay && nullNodeNbboBidDisplay.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) NbboBidDisplay = null;
+            if (parseNode.GetChildNode("open_interest") is null) { _explicitNullValueOpenInterest = default!; _explicitNullProperties?.Remove("open_interest"); }
+            else if (parseNode.GetChildNode("open_interest") is { } nullNodeOpenInterest && nullNodeOpenInterest.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OpenInterest = null;
             if (parseNode.GetChildNode("price") is null) { _explicitNullValuePrice = default!; _explicitNullProperties?.Remove("price"); }
             else if (parseNode.GetChildNode("price") is { } nullNodePrice && nullNodePrice.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Price = null;
             if (parseNode.GetChildNode("price_display") is null) { _explicitNullValuePriceDisplay = default!; _explicitNullProperties?.Remove("price_display"); }
@@ -170,6 +172,9 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
         public string NbboBidDisplay { get => _explicitNullValueNbboBidDisplay; set { _explicitNullValueNbboBidDisplay = value; AdditionalData?.Remove("nbbo_bid_display"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("nbbo_bid_display"); else _explicitNullProperties?.Remove("nbbo_bid_display"); } }
         private string _explicitNullValueNbboBidDisplay = default!;
 #endif
+        /// <summary>Open interest of the contract at the time of the trade, which is the last value CME had published by then. For block trades it is the value when the block was reported.Null for spreads, for contracts without a published value and for older trades that were stored without it.</summary>
+        public int? OpenInterest { get => _explicitNullValueOpenInterest; set { _explicitNullValueOpenInterest = value; AdditionalData?.Remove("open_interest"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("open_interest"); else _explicitNullProperties?.Remove("open_interest"); } }
+        private int? _explicitNullValueOpenInterest = default!;
         /// <summary>The price property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -311,7 +316,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(31)
+            return new Dictionary<string, Action<IParseNode>>(32)
             {
                 { "action", n => { var parsed = n.GetEnumValue<global::Soenneker.UnusualWhales.OpenApiClient.Models.FuturesFlowDataItemAction>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueAction = default; _explicitNullProperties?.Remove("action"); AdditionalData["action"] = unknown; } else { Action = parsed; AdditionalData.Remove("action"); } } },
                 { "clr_sym", n => { ClrSym = n.GetStringValue(); } },
@@ -328,6 +333,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
                 { "nbbo_ask_display", n => { NbboAskDisplay = n.GetStringValue(); } },
                 { "nbbo_bid", n => { NbboBid = n.GetStringValue(); } },
                 { "nbbo_bid_display", n => { NbboBidDisplay = n.GetStringValue(); } },
+                { "open_interest", n => { OpenInterest = n.GetIntValue(); } },
                 { "price", n => { Price = n.GetStringValue(); } },
                 { "price_display", n => { PriceDisplay = n.GetStringValue(); } },
                 { "product", n => { Product = n.GetStringValue(); } },
@@ -368,6 +374,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Models
             writer.WriteStringValue("nbbo_ask_display", NbboAskDisplay);
             writer.WriteStringValue("nbbo_bid", NbboBid);
             writer.WriteStringValue("nbbo_bid_display", NbboBidDisplay);
+            writer.WriteIntValue("open_interest", OpenInterest);
             writer.WriteStringValue("price", Price);
             writer.WriteStringValue("price_display", PriceDisplay);
             writer.WriteStringValue("product", Product);
