@@ -40,7 +40,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Trades
         {
         }
         /// <summary>
-        /// Returns the trades of a Solana token: swaps as well as liquidity adds and removes.Pass either `next_token`, or `before` with an optional `before_tx`, or both `from` and `to`. Each response has a `next_token` while more trades are available. A page holds every trade of the transaction it ends on, so it can hold more than `limit` trades.
+        /// Returns the trades of a Solana token: swaps as well as liquidity adds and removes.With `token` but without `next_token`, `before`, `before_tx`, `from` and `to`, it returns the latest trades, newest first.Pass either `next_token`, or `before` with an optional `before_tx`, or both `from` and `to`. Each response has a `next_token` while more trades are available. A page holds every trade of the transaction it ends on, so it can hold more than `limit` trades.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.UnusualWhales.OpenApiClient.Models.CryptoTransactionsListResponse"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -73,7 +73,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Trades
             return await RequestAdapter.SendAsync<global::Soenneker.UnusualWhales.OpenApiClient.Models.CryptoTransactionsListResponse>(requestInfo, global::Soenneker.UnusualWhales.OpenApiClient.Models.CryptoTransactionsListResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Returns the trades of a Solana token: swaps as well as liquidity adds and removes.Pass either `next_token`, or `before` with an optional `before_tx`, or both `from` and `to`. Each response has a `next_token` while more trades are available. A page holds every trade of the transaction it ends on, so it can hold more than `limit` trades.
+        /// Returns the trades of a Solana token: swaps as well as liquidity adds and removes.With `token` but without `next_token`, `before`, `before_tx`, `from` and `to`, it returns the latest trades, newest first.Pass either `next_token`, or `before` with an optional `before_tx`, or both `from` and `to`. Each response has a `next_token` while more trades are available. A page holds every trade of the transaction it ends on, so it can hold more than `limit` trades.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -101,7 +101,7 @@ namespace Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Trades
             return new global::Soenneker.UnusualWhales.OpenApiClient.Api.Crypto.Trades.TradesRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Returns the trades of a Solana token: swaps as well as liquidity adds and removes.Pass either `next_token`, or `before` with an optional `before_tx`, or both `from` and `to`. Each response has a `next_token` while more trades are available. A page holds every trade of the transaction it ends on, so it can hold more than `limit` trades.
+        /// Returns the trades of a Solana token: swaps as well as liquidity adds and removes.With `token` but without `next_token`, `before`, `before_tx`, `from` and `to`, it returns the latest trades, newest first.Pass either `next_token`, or `before` with an optional `before_tx`, or both `from` and `to`. Each response has a `next_token` while more trades are available. A page holds every trade of the transaction it ends on, so it can hold more than `limit` trades.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class TradesRequestBuilderGetQueryParameters 
